@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools==75.1.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vaudit"
+version = "1.0.0"
+description = "Deterministic policy & invariant auditor for autonomous voice agents (Yubi Problem 4)"
+requires-python = ">=3.11"
+dependencies = []  # stdlib only at runtime
+
+[project.optional-dependencies]
+test = ["pytest==8.3.3", "hypothesis==6.112.0"]
+
+[project.scripts]
+vaudit = "vaudit.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"

@@ -1,0 +1,5 @@
+out
+.venv
+.git
+**/__pycache__
+.hypothesis
