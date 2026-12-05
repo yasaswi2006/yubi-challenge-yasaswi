@@ -2,8 +2,8 @@
 
 **Candidate Name:** V. Yasaswi
 **Institution & Roll Identifier:** VIT-AP University | 23BCB7131
-**GitHub Repository Link:** `<REPO_URL>`
-**Target Commit Hash:** `<COMMIT_SHA>`
+**GitHub Repository Link:** https://github.com/yasaswi2006/yubi-challenge-yasaswi
+**Target Commit Hash:** `c5f0a53b1c626af797dd2353f8599c33525f224e` (code commit; the final submitted commit only adds these two header values)
 
 ## 1. Problem Definition
 Voice agents (collections, telesales) place 100k calls/day. Every transcript must be audited against policy (RBI Fair Practices Code, TRAI calling windows, privacy, AI disclosure) **deterministically, cheaply, without leaking the PII it inspects**. Misses are regulatory incidents; an auditor that crashes into PASS is the worst failure.
